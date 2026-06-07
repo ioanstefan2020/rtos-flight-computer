@@ -1,0 +1,4 @@
+flight_sim
+*.o
+Core/Src/*.o
+.DS_Store
